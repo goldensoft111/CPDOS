@@ -8,7 +8,7 @@ extern "C" void kernel_main() {
     timer::init();
 
     char* vga = (char*)0xB8000;
-    const char* msg = "Hello from CPPDOS!";
+    const char* msg = "== CPPDOS ==";
     int i = 0;
 
     while (msg[i]) {
